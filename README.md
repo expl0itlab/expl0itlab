@@ -63,6 +63,8 @@ Our operators are measured by results. Not certifications.
 
 All tools are built around real offensive security workflows, not demos.
 
+bugrater-verify-f7a072551e790ca235
+
 ---
 
 ## Core Focus Areas
